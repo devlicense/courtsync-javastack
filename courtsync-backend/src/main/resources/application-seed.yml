@@ -1,0 +1,9 @@
+spring:
+  main:
+    web-application-type: none
+
+logging:
+  level:
+    com.courtsync.seed: INFO
+    org.springframework: WARN
+    org.mongodb.driver: WARN

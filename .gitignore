@@ -1,0 +1,68 @@
+# ============ Frontend (Node / Next.js) ============
+node_modules/
+.pnp/
+.pnp.js
+.next/
+.turbo/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Lockfile choice — keep package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ============ Backend (Java / Spring Boot / Maven) ============
+target/
+*.jar
+*.war
+*.ear
+*.nar
+*.class
+hs_err_pid*
+replay_pid*
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle (just in case)
+.gradle/
+build/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# ============ Environment variables ============
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ============ Editors / OS / IDE ============
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.eclipse/
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+.apt_generated_tests/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+spring-shell.log

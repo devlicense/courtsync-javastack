@@ -1,0 +1,28 @@
+server:
+  port: 5000
+
+spring:
+  application:
+    name: courtsync-backend
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/courtsync}
+      auto-index-creation: true
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 50MB
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:courtsync-dev-secret-change-me-must-be-at-least-256-bits-long}
+    expiration-ms: 86400000  # 24h — BE-03: no refresh, long-lived access token only
+  cors:
+    allowed-origins: ${FRONTEND_URL:http://localhost:3000}
+  payment:
+    secret: ${PAYMENT_SECRET:courtsync-payment-mock-secret}
+
+logging:
+  level:
+    org.springframework.data.mongodb: INFO
+    com.courtsync: DEBUG
